@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Trang-1" id="DCA9-7vvCGT7fdd8EHPK">
+    <mxGraphModel dx="1414" dy="1946" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-16" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-17" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="BOOKS" vertex="1">
+          <mxGeometry height="60" width="120" x="120" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-10" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-11" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-12" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="zsSYTLRWk1NzkAOlv9oQ-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-13" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60a917;fontColor=#ffffff;strokeColor=#2D7600;" value="AUTHORS" vertex="1">
+          <mxGeometry height="60" width="120" x="530" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-4" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-5" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-20" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=1;exitDx=0;exitDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-21" edge="1" parent="1" source="zsSYTLRWk1NzkAOlv9oQ-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="zsSYTLRWk1NzkAOlv9oQ-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-3" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d80073;fontColor=#ffffff;strokeColor=#A50040;" value="BOOK_AUTHOR" vertex="1">
+          <mxGeometry height="80" width="120" x="330" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="name" vertex="1">
+          <mxGeometry height="70" width="110" x="670" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="author-id (PK)" vertex="1">
+          <mxGeometry height="70" width="110" x="535" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-8" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="birth-year" vertex="1">
+          <mxGeometry height="70" width="110" x="550" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="bio" vertex="1">
+          <mxGeometry height="80" width="120" x="700" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-14" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="book_id (PK)" vertex="1">
+          <mxGeometry height="80" width="120" x="40" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="title" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="author_id (fk)" vertex="1">
+          <mxGeometry height="80" width="120" x="294" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="book_id(fk)" vertex="1">
+          <mxGeometry height="80" width="120" x="300" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="zsSYTLRWk1NzkAOlv9oQ-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;h2 data-section-id=&quot;dxuooj&quot; data-start=&quot;101&quot; data-end=&quot;133&quot;&gt;&amp;nbsp;Phân tích logic&amp;nbsp;&lt;/h2&gt;&lt;br&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;Việc coi &lt;strong data-start=&quot;144&quot; data-end=&quot;186&quot;&gt;AUTHORS là thuộc tính của BOOKS là sai&lt;/strong&gt; vì:&lt;/p&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;&lt;strong data-start=&quot;194&quot; data-end=&quot;224&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Tác giả có thông tin riêng&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; (tên, năm sinh, tiểu sử) → phải là &lt;/span&gt;&lt;strong data-start=&quot;260&quot; data-end=&quot;280&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;thực thể độc lập&lt;/strong&gt;&lt;/p&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;&lt;strong data-start=&quot;283&quot; data-end=&quot;321&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Một tác giả có thể viết nhiều sách&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; → nếu để trong BOOKS sẽ bị &lt;/span&gt;&lt;strong data-start=&quot;349&quot; data-end=&quot;364&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;lặp dữ liệu&lt;/strong&gt;&lt;/p&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Khi cập nhật thông tin tác giả → phải sửa ở nhiều nơi → gây &lt;/span&gt;&lt;strong data-start=&quot;427&quot; data-end=&quot;447&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;sai lệch dữ liệu&lt;/strong&gt;&lt;/p&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Không đáp ứng được yêu cầu:&amp;nbsp;&lt;/span&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;“Xem danh sách các sách của một tác giả”&lt;/span&gt;&lt;/p&gt;&lt;p data-start=&quot;135&quot; data-end=&quot;190&quot;&gt;&lt;strong data-start=&quot;527&quot; data-end=&quot;540&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Kết luận:&amp;nbsp;&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;Cần tách AUTHORS thành &lt;/span&gt;&lt;strong data-start=&quot;566&quot; data-end=&quot;584&quot; style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;thực thể riêng&lt;/strong&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt; và liên kết với BOOKS để tránh dư thừa và đảm bảo tính mở rộng.&lt;/span&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="190" width="640" x="80" y="-100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
